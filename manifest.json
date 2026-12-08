@@ -1,0 +1,426 @@
+{
+ "version": "0a284a941e93",
+ "n_images": 60,
+ "images": [
+  {
+   "id": "062637e2e6",
+   "loc": "2fd8223a",
+   "zone": "Z4",
+   "tod": "day",
+   "src": "images/062637e2e6.jpg"
+  },
+  {
+   "id": "0664f1222a",
+   "loc": "d350fef5",
+   "zone": "Z5",
+   "tod": "night",
+   "src": "images/0664f1222a.jpg"
+  },
+  {
+   "id": "0a45c102ee",
+   "loc": "74e24d9a",
+   "zone": "Z5",
+   "tod": "day",
+   "src": "images/0a45c102ee.jpg"
+  },
+  {
+   "id": "0c4c797639",
+   "loc": "1704ee07",
+   "zone": "Z2",
+   "tod": "night",
+   "src": "images/0c4c797639.jpg"
+  },
+  {
+   "id": "13d354e0fb",
+   "loc": "0437f357",
+   "zone": "Z5",
+   "tod": "day",
+   "src": "images/13d354e0fb.jpg"
+  },
+  {
+   "id": "17786f2b09",
+   "loc": "1704ee07",
+   "zone": "Z2",
+   "tod": "day",
+   "src": "images/17786f2b09.jpg"
+  },
+  {
+   "id": "26c765577b",
+   "loc": "a639ab51",
+   "zone": "Z6",
+   "tod": "night",
+   "src": "images/26c765577b.jpg"
+  },
+  {
+   "id": "2953d460a2",
+   "loc": "74e24d9a",
+   "zone": "Z5",
+   "tod": "night",
+   "src": "images/2953d460a2.jpg"
+  },
+  {
+   "id": "2a7893837c",
+   "loc": "92aee357",
+   "zone": "Z3",
+   "tod": "day",
+   "src": "images/2a7893837c.jpg"
+  },
+  {
+   "id": "2b78a3da95",
+   "loc": "5bb9b19a",
+   "zone": "Z1",
+   "tod": "day",
+   "src": "images/2b78a3da95.jpg"
+  },
+  {
+   "id": "31bde0e3c6",
+   "loc": "e3b883f7",
+   "zone": "Z2",
+   "tod": "day",
+   "src": "images/31bde0e3c6.jpg"
+  },
+  {
+   "id": "351dccde5c",
+   "loc": "ae33efd2",
+   "zone": "Z2",
+   "tod": "day",
+   "src": "images/351dccde5c.jpg"
+  },
+  {
+   "id": "3af526408d",
+   "loc": "1e41353e",
+   "zone": "Z5",
+   "tod": "night",
+   "src": "images/3af526408d.jpg"
+  },
+  {
+   "id": "431733fd01",
+   "loc": "f7cbbc8e",
+   "zone": "Z3",
+   "tod": "day",
+   "src": "images/431733fd01.jpg"
+  },
+  {
+   "id": "45e44a5749",
+   "loc": "2281b222",
+   "zone": "Z3",
+   "tod": "day",
+   "src": "images/45e44a5749.jpg"
+  },
+  {
+   "id": "4759c7a4b7",
+   "loc": "e513d5db",
+   "zone": "Z4",
+   "tod": "night",
+   "src": "images/4759c7a4b7.jpg"
+  },
+  {
+   "id": "4dd0459afd",
+   "loc": "5d9b83c4",
+   "zone": "Z4",
+   "tod": "day",
+   "src": "images/4dd0459afd.jpg"
+  },
+  {
+   "id": "4f27ada905",
+   "loc": "ae33efd2",
+   "zone": "Z2",
+   "tod": "night",
+   "src": "images/4f27ada905.jpg"
+  },
+  {
+   "id": "526cc9732e",
+   "loc": "cf2b8007",
+   "zone": "Z2",
+   "tod": "day",
+   "src": "images/526cc9732e.jpg"
+  },
+  {
+   "id": "5495697d0e",
+   "loc": "5bb9b19a",
+   "zone": "Z1",
+   "tod": "night",
+   "src": "images/5495697d0e.jpg"
+  },
+  {
+   "id": "5fc06413bc",
+   "loc": "10412644",
+   "zone": "Z3",
+   "tod": "day",
+   "src": "images/5fc06413bc.jpg"
+  },
+  {
+   "id": "63369d8f29",
+   "loc": "5aee7006",
+   "zone": "Z1",
+   "tod": "night",
+   "src": "images/63369d8f29.jpg"
+  },
+  {
+   "id": "6539ddf8ed",
+   "loc": "f7cbbc8e",
+   "zone": "Z3",
+   "tod": "night",
+   "src": "images/6539ddf8ed.jpg"
+  },
+  {
+   "id": "6590239412",
+   "loc": "2fd8223a",
+   "zone": "Z4",
+   "tod": "night",
+   "src": "images/6590239412.jpg"
+  },
+  {
+   "id": "671dba42f1",
+   "loc": "18294faf",
+   "zone": "Z6",
+   "tod": "day",
+   "src": "images/671dba42f1.jpg"
+  },
+  {
+   "id": "7480bc2359",
+   "loc": "d350fef5",
+   "zone": "Z5",
+   "tod": "day",
+   "src": "images/7480bc2359.jpg"
+  },
+  {
+   "id": "74ef02c29e",
+   "loc": "b192abc8",
+   "zone": "Z1",
+   "tod": "day",
+   "src": "images/74ef02c29e.jpg"
+  },
+  {
+   "id": "77f790b7d2",
+   "loc": "9c6e1d41",
+   "zone": "Z4",
+   "tod": "night",
+   "src": "images/77f790b7d2.jpg"
+  },
+  {
+   "id": "77fe287c07",
+   "loc": "41c913ca",
+   "zone": "Z1",
+   "tod": "night",
+   "src": "images/77fe287c07.jpg"
+  },
+  {
+   "id": "7b690778ba",
+   "loc": "0cb9e6f8",
+   "zone": "Z4",
+   "tod": "day",
+   "src": "images/7b690778ba.jpg"
+  },
+  {
+   "id": "7c857dc385",
+   "loc": "cf2b8007",
+   "zone": "Z2",
+   "tod": "night",
+   "src": "images/7c857dc385.jpg"
+  },
+  {
+   "id": "7d57a74908",
+   "loc": "85f5b71f",
+   "zone": "Z1",
+   "tod": "night",
+   "src": "images/7d57a74908.jpg"
+  },
+  {
+   "id": "7f9b1b1756",
+   "loc": "18294faf",
+   "zone": "Z6",
+   "tod": "night",
+   "src": "images/7f9b1b1756.jpg"
+  },
+  {
+   "id": "8400e687d0",
+   "loc": "41c913ca",
+   "zone": "Z1",
+   "tod": "day",
+   "src": "images/8400e687d0.jpg"
+  },
+  {
+   "id": "8622ebe556",
+   "loc": "0cb9e6f8",
+   "zone": "Z4",
+   "tod": "night",
+   "src": "images/8622ebe556.jpg"
+  },
+  {
+   "id": "88dd20241a",
+   "loc": "188dbdb7",
+   "zone": "Z6",
+   "tod": "day",
+   "src": "images/88dd20241a.jpg"
+  },
+  {
+   "id": "8cd46d85a2",
+   "loc": "1e41353e",
+   "zone": "Z5",
+   "tod": "day",
+   "src": "images/8cd46d85a2.jpg"
+  },
+  {
+   "id": "9b500abf5a",
+   "loc": "e0d67adc",
+   "zone": "Z4",
+   "tod": "day",
+   "src": "images/9b500abf5a.jpg"
+  },
+  {
+   "id": "9c39a36c31",
+   "loc": "086b7402",
+   "zone": "Z1",
+   "tod": "day",
+   "src": "images/9c39a36c31.jpg"
+  },
+  {
+   "id": "9f83f6bece",
+   "loc": "30f6b900",
+   "zone": "Z2",
+   "tod": "night",
+   "src": "images/9f83f6bece.jpg"
+  },
+  {
+   "id": "a0ab0af60c",
+   "loc": "8ec99257",
+   "zone": "Z6",
+   "tod": "night",
+   "src": "images/a0ab0af60c.jpg"
+  },
+  {
+   "id": "a4c768065d",
+   "loc": "b192abc8",
+   "zone": "Z1",
+   "tod": "night",
+   "src": "images/a4c768065d.jpg"
+  },
+  {
+   "id": "ad10bdd1d4",
+   "loc": "964b5a59",
+   "zone": "Z3",
+   "tod": "night",
+   "src": "images/ad10bdd1d4.jpg"
+  },
+  {
+   "id": "b7fe589216",
+   "loc": "5aee7006",
+   "zone": "Z1",
+   "tod": "day",
+   "src": "images/b7fe589216.jpg"
+  },
+  {
+   "id": "b8a6dc5554",
+   "loc": "a639ab51",
+   "zone": "Z6",
+   "tod": "day",
+   "src": "images/b8a6dc5554.jpg"
+  },
+  {
+   "id": "c110250b8b",
+   "loc": "8d060b40",
+   "zone": "Z6",
+   "tod": "day",
+   "src": "images/c110250b8b.jpg"
+  },
+  {
+   "id": "c3b850ae3d",
+   "loc": "b30408f4",
+   "zone": "Z3",
+   "tod": "night",
+   "src": "images/c3b850ae3d.jpg"
+  },
+  {
+   "id": "c3c901c9b2",
+   "loc": "9c6e1d41",
+   "zone": "Z4",
+   "tod": "day",
+   "src": "images/c3c901c9b2.jpg"
+  },
+  {
+   "id": "c9fc5c2927",
+   "loc": "e0d67adc",
+   "zone": "Z4",
+   "tod": "night",
+   "src": "images/c9fc5c2927.jpg"
+  },
+  {
+   "id": "d9a9021872",
+   "loc": "9abead51",
+   "zone": "Z5",
+   "tod": "day",
+   "src": "images/d9a9021872.jpg"
+  },
+  {
+   "id": "daa8956a1e",
+   "loc": "bdbcf3b1",
+   "zone": "Z2",
+   "tod": "night",
+   "src": "images/daa8956a1e.jpg"
+  },
+  {
+   "id": "daf29abded",
+   "loc": "2281b222",
+   "zone": "Z3",
+   "tod": "night",
+   "src": "images/daf29abded.jpg"
+  },
+  {
+   "id": "ec028f35c0",
+   "loc": "92aee357",
+   "zone": "Z3",
+   "tod": "night",
+   "src": "images/ec028f35c0.jpg"
+  },
+  {
+   "id": "f284f8bcd2",
+   "loc": "964b5a59",
+   "zone": "Z3",
+   "tod": "day",
+   "src": "images/f284f8bcd2.jpg"
+  },
+  {
+   "id": "f2a17d22ed",
+   "loc": "0437f357",
+   "zone": "Z5",
+   "tod": "night",
+   "src": "images/f2a17d22ed.jpg"
+  },
+  {
+   "id": "f5bc8639cb",
+   "loc": "2273f1ea",
+   "zone": "Z6",
+   "tod": "night",
+   "src": "images/f5bc8639cb.jpg"
+  },
+  {
+   "id": "f8549c4d27",
+   "loc": "2273f1ea",
+   "zone": "Z6",
+   "tod": "day",
+   "src": "images/f8549c4d27.jpg"
+  },
+  {
+   "id": "f92dfaaa7c",
+   "loc": "bdbcf3b1",
+   "zone": "Z2",
+   "tod": "day",
+   "src": "images/f92dfaaa7c.jpg"
+  },
+  {
+   "id": "feff5347fa",
+   "loc": "98caf186",
+   "zone": "Z5",
+   "tod": "night",
+   "src": "images/feff5347fa.jpg"
+  },
+  {
+   "id": "ffa77a51d1",
+   "loc": "8d060b40",
+   "zone": "Z6",
+   "tod": "night",
+   "src": "images/ffa77a51d1.jpg"
+  }
+ ]
+}
