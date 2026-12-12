@@ -44,9 +44,11 @@
   // Steps:
   // 1. Group images by location (a paired location has a day and a night image).
   // 2. Zone quotas in proportion to each zone's number of images.
-  // 3. Within a zone, draw locations without replacement with weight = images at that
-  //    location, so a paired location is twice as likely as a single one. Combined with
-  //    step 4 this gives every image roughly the same chance of being shown.
+  // 3. Within a zone, split the quota across day-only, night-only and paired locations in
+  //    proportion to their images (pairs count twice), with randomized rounding, and draw at
+  //    random inside each class. A global correction moves single slots between day and night
+  //    so the paired locations can make the rater's split even. Every image keeps roughly the
+  //    same chance of being shown.
   // 4. Single-photo locations show their only photo; paired locations show the version
   //    that brings the rater closest to an even day/night split, ties broken at random.
   //    A rater therefore never sees both photos of the same spot.
@@ -70,12 +72,46 @@
       if (quotas[z] < locsPerZone[z]) { quotas[z]++; short--; }
     }
 
+    const cls = zones.map(z => {
+      const zl = locs.filter(l => l.zone === z);
+      return {
+        D: zl.filter(l => l.imgs.day && !l.imgs.night),
+        N: zl.filter(l => l.imgs.night && !l.imgs.day),
+        P: zl.filter(l => l.imgs.day && l.imgs.night)
+      };
+    });
+    const take = cls.map((c, zi) => {
+      // randomized rounding (systematic sampling): each class gets its exact expected share on average
+      const sz = [c.D.length, c.N.length, 2 * c.P.length], sum = sz[0] + sz[1] + sz[2];
+      const raw = sz.map(x => (sum ? quotas[zi] * x / sum : 0));
+      const t = raw.map(Math.floor);
+      let cum = rng();
+      for (let k = 0; k < 3; k++) { const f = raw[k] - t[k]; const before = Math.floor(cum); cum += f; if (Math.floor(cum) > before) t[k]++; }
+      const cap = [c.D.length, c.N.length, c.P.length];
+      let spill = 0;
+      for (let k = 0; k < 3; k++) { if (t[k] > cap[k]) { spill += t[k] - cap[k]; t[k] = cap[k]; } }
+      for (let k = 0; spill > 0 && k < 9; k++) { const j = k % 3; if (t[j] < cap[j]) { t[j]++; spill--; } }
+      return t;
+    });
+    const totD = () => take.reduce((s, t) => s + t[0], 0);
+    const totN = () => take.reduce((s, t) => s + t[1], 0);
+    const totP = () => take.reduce((s, t) => s + t[2], 0);
+    for (let guard = 0; guard < 4 * n && Math.abs(totD() - totN()) > totP() + 1; guard++) {
+      const needDay = totD() < totN();
+      const order = shuffle(zones.map((_, i) => i), rng);
+      let moved = false;
+      for (const zi of order) {
+        const t = take[zi], c = cls[zi];
+        if (needDay && t[1] > 0 && t[0] < c.D.length) { t[1]--; t[0]++; moved = true; break; }
+        if (!needDay && t[0] > 0 && t[1] < c.N.length) { t[0]--; t[1]++; moved = true; break; }
+      }
+      if (!moved) break;
+    }
     let chosen = [];
-    zones.forEach((z, zi) => {
-      const keyed = locs.filter(l => l.zone === z)
-        .map(l => ({ l, key: Math.pow(rng(), 1 / Object.keys(l.imgs).length) }))
-        .sort((a, b) => b.key - a.key);
-      chosen = chosen.concat(keyed.slice(0, quotas[zi]).map(x => x.l));
+    cls.forEach((c, zi) => {
+      ['D', 'N', 'P'].forEach((k, j) => {
+        chosen = chosen.concat(shuffle(c[k].slice(), rng).slice(0, take[zi][j]));
+      });
     });
     chosen = shuffle(chosen, rng);
 
