@@ -76,11 +76,10 @@
   function rate(v) {
     if (busy) return;
     busy = true; setButtons(false);
-    const ms = Math.round(performance.now() - t0);
     const it = S.seq[S.i];
     const ap = it.ac ? (v === it.expect ? 1 : 0) : '';
-    // [image_id, rating, response_ms, position, is_attention_check, attention_passed, tab_hidden]
-    S.r.push([it.id, v, ms, S.i + 1, it.ac ? 1 : 0, ap, hiddenDuring]);
+    // [image_id, rating, response_ms (not recorded since 12 Dec 2026: always null), position, is_attention_check, attention_passed, tab_hidden]
+    S.r.push([it.id, v, null, S.i + 1, it.ac ? 1 : 0, ap, hiddenDuring]);
     S.i++; store();
     if (S.i >= S.seq.length) {
       S.done = true; store();
