@@ -2,7 +2,7 @@
 window.SURVEY_CONFIG = {
   // false: every response goes to the TEST form, whatever the link says.
   // Set to true only after the real photos are in and the pilot passed.
-  LIVE: false,
+  LIVE: true,
 
   // Google Form endpoints: .../formResponse and the entry id of the one long-answer question.
   FORM_LIVE: { url: 'https://docs.google.com/forms/d/e/1FAIpQLSdx6mEqoRBqufx-AlciXdeiamZYF5Bhmgjft8gw9lvmGVTy5Q/formResponse', entry: 'entry.680840664' },
