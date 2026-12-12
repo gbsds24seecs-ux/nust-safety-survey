@@ -96,7 +96,7 @@
     const totD = () => take.reduce((s, t) => s + t[0], 0);
     const totN = () => take.reduce((s, t) => s + t[1], 0);
     const totP = () => take.reduce((s, t) => s + t[2], 0);
-    for (let guard = 0; guard < 4 * n && Math.abs(totD() - totN()) > totP() + 1; guard++) {
+    for (let guard = 0; guard < 4 * n && Math.abs(totD() - totN()) > 1; guard++) {
       const needDay = totD() < totN();
       const order = shuffle(zones.map((_, i) => i), rng);
       let moved = false;
