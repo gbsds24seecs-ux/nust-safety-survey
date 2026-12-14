@@ -130,6 +130,13 @@
   }
 
   function init() {
+    if (C.CLOSED && MODE !== 'test') {
+      // Survey closed (14 Dec 2026): show a message instead of the survey.
+      document.body.innerHTML = '<main style="max-width:560px;margin:15vh auto;padding:0 20px;font-family:system-ui,sans-serif;text-align:center">' +
+        '<h1 style="font-size:1.6em">This survey is now closed</h1>' +
+        '<p>Thank you to everyone who took part. We are no longer collecting responses.</p></main>';
+      return;
+    }
     if (MODE === 'test') $('testbanner').hidden = false;
     if (C.CONTACT) $('contact').textContent = C.CONTACT;
     wire();
